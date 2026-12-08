@@ -1,0 +1,146 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #cdeaf6;
+}
+
+canvas {
+  display: block;
+}
+
+/* p5 提示層：疊在 three.js 畫面上方，且不擋住滑鼠事件 */
+#hud {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* ===== 角色換裝面板 ===== */
+#cz-open,
+#customizer {
+  position: fixed;
+  right: 14px;
+  top: 14px;
+  z-index: 20;
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  color: #2f4157;
+}
+
+#cz-open {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 4px 14px rgba(60, 100, 140, 0.22);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#cz-open:hover {
+  background: #fff;
+}
+
+#customizer {
+  width: 268px;
+  max-height: calc(100vh - 28px);
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 8px 28px rgba(60, 100, 140, 0.28);
+  overflow: hidden;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.cz-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  font-size: 15px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ffd9e3, #d9f0ff);
+}
+
+.cz-done {
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: #2f4157;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cz-body {
+  padding: 8px 14px 4px;
+  overflow-y: auto;
+}
+
+.cz-row {
+  margin: 8px 0 12px;
+}
+
+.cz-label {
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #6b7f94;
+}
+
+.cz-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cz-chip {
+  padding: 5px 10px;
+  border: 1.5px solid #d5e2ee;
+  border-radius: 999px;
+  background: #fff;
+  color: #2f4157;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cz-chip:hover {
+  border-color: #9bb8d3;
+}
+
+.cz-chip.active {
+  border-color: #ff7aa0;
+  background: #ffe5ec;
+  color: #b3294f;
+  font-weight: 700;
+}
+
+.cz-swatch {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.5px #d5e2ee;
+  cursor: pointer;
+}
+
+.cz-swatch:hover {
+  box-shadow: 0 0 0 1.5px #9bb8d3;
+}
+
+.cz-swatch.active {
+  box-shadow: 0 0 0 2.5px #ff7aa0;
+}
+
+.cz-foot {
+  display: flex;
+  gap: 8px;
+  padding: 10px 14px 14px;
+  border-top: 1px solid #e6eef6;
+}

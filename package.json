@@ -1,0 +1,13 @@
+{
+  "name": "multiplayer-quiz-island-server",
+  "version": "1.0.0",
+  "description": "多人遊戲與答題排行榜即時連線伺服器（Express + Socket.io，純記憶體運作）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
